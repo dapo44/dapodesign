@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <!-- META / SEO -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+
+  <title>DAPOdesign - Nowoczesne strony internetowe</title>
+
+  <meta name="description" content="DAPOdesign - projektowanie nowoczesnych stron internetowych, landing page, stron firmowych i portfolio dla marek oraz biznesów." />
+
+  <!-- STYLE -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+		<div class="form-modal" id="formModal">
+  			<div class="form-modal-box">
+    			<div class="form-modal-icon">✓</div>
+    				<h3>Wiadomość wysłana</h3>
+    				<p>Dziękuję za kontakt. Odpowiem możliwie najszybciej.</p>
+    				<button type="button" id="closeFormModal">Zamknij</button>
+  			</div>
+		</div>
+
+	<body>
+  <!-- NAWIGACJA -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">DAPO<span>design</span></a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Główna nawigacja">
+        <a href="#uslugi">Usługi</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#proces">Proces</a>
+        <a href="#wycena">Darmowa wycena</a>
+        <a href="#kontakt">Kontakt</a>
+        <a href="#wycena" class="nav-cta">Darmowa wycena</a>
+      </nav>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Otwórz menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero section">
+      <div class="container hero-content reveal">
+        <h1>Nowoczesne strony internetowe<br />dla firm i marek osobistych</h1>
+        <p>Projektuję i tworzę profesjonalne strony internetowe dopasowane do indywidualnych potrzeb – od prostych landing page'y po rozbudowane serwisy firmowe.</p>
+
+        <div class="hero-buttons">
+          <a href="#wycena" class="btn btn-primary">Darmowa wycena <span>→</span></a>
+          <a href="#portfolio" class="btn btn-secondary">Zobacz realizacje</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- USŁUGI -->
+    <section id="uslugi" class="section services">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2>Usługi</h2>
+          <p>Kompleksowe rozwiązania internetowe dopasowane do potrzeb Twojego biznesu.</p>
+        </div>
+
+        <div class="services-orbit reveal">
+          <div class="orbit-line orbit-line-x"></div>
+          <div class="orbit-line orbit-line-y"></div>
+
+          <div class="orbit-center">
+            <div class="orbit-logo">DAPO<span>design</span></div>
+            <p>web design</p>
+          </div>
+
+          <article class="orbit-card orbit-top">
+            <div class="orbit-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="4" y="6" width="16" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path d="M4 10h16" fill="none" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </div>
+            <h3>Landing Page / Wizytówka</h3>
+            <p>Prosta i nowoczesna strona prezentująca firmę, ofertę i kontakt.</p>
+          </article>
+
+          <article class="orbit-card orbit-right">
+            <div class="orbit-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 19V5h8v14" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path d="M13 10h6v9" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path d="M8 8h2M8 12h2M8 16h2M16 13h1M16 16h1" fill="none" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </div>
+            <h3>Strony firmowe</h3>
+            <p>Profesjonalne strony budujące wiarygodność marki.</p>
+          </article>
+
+          <article class="orbit-card orbit-bottom">
+            <div class="orbit-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 16l5-5 4 4 7-8" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path d="M15 7h5v5" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path d="M4 20h16" fill="none" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </div>
+            <h3>SEO i Google Ads</h3>
+            <p>Widoczność w Google i skuteczne kampanie reklamowe.</p>
+          </article>
+
+          <article class="orbit-card orbit-left">
+            <div class="orbit-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12a7 7 0 0 1 14 0" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path d="M5 12v4a2 2 0 0 0 2 2h1v-6H5zM19 12v4a2 2 0 0 1-2 2h-1v-6h3z" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path d="M9 19h3" fill="none" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </div>
+            <h3>Wsparcie techniczne</h3>
+            <p>Pomoc w utrzymaniu, aktualizacji i rozwoju strony.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="section portfolio">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2>Realizacje</h2>
+          <p>Przykładowe projekty stron internetowych.</p>
+        </div>
+
+        <div class="grid portfolio-grid">
+          <a class="project-card reveal" href="https://xn--labud-wykoczenia-rzc.pl/" target="_blank" rel="noopener noreferrer">
+            <div class="project-image">
+              <img src="assets/labud.png" alt="LABUD - Kompleksowe wykończenia wnętrz" />
+            </div>
+            <div class="project-body">
+              <span>Strona firmowa</span>
+              <h3>LABUD - Kompleksowe wykończenia wnętrz</h3>
+              <p>Nowoczesna strona internetowa dla firmy specjalizującej się w kompleksowych wykończeniach wnętrz.</p>
+              <strong>Zobacz projekt ↗</strong>
+            </div>
+          </a>
+
+          <a class="project-card reveal" href="https://www.figma.com/make/czRjPv4jJBvvO2WSLe7WOu/Luksusowa-strona-internetowa-TanLAB?t=N04CDMjGl61j5hQI-20&fullscreen=1" target="_blank" rel="noopener noreferrer">
+            <div class="project-image">
+              <img src="assets/tanlab.png" alt="TanLab Solarium - Krynica Zdrój" />
+            </div>
+            <div class="project-body">
+              <span>Strona firmowa</span>
+              <h3>TanLab Solarium - Krynica Zdrój</h3>
+              <p>Poglądowy projekt luksusowej strony dla solarium TanLab w Krynicy-Zdrój, prezentująca usługi i ofertę salonu.</p>
+              <strong>Zobacz projekt ↗</strong>
+            </div>
+          </a>
+
+          <a class="project-card reveal" href="https://www.figma.com/make/f4MYYNr46Rzh3TipZBfOfC/Nowoczesna-strona-BusRent-GO?t=gYBursap3YdtgKms-20&fullscreen=1" target="_blank" rel="noopener noreferrer">
+            <div class="project-image">
+              <img src="assets/busrentgo.png" alt="BusRent GO - wypożyczalnia busów" />
+            </div>
+            <div class="project-body">
+              <span>Strona firmowa</span>
+              <h3>BusRent GO - wypożyczalnia busów</h3>
+              <p>Poglądowy projekt strony dla fikcyjnej firmy BusRent GO, oferującej wynajem busów.</p>
+              <strong>Zobacz projekt ↗</strong>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCES -->
+    <section id="proces" class="section process">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2>Jak wygląda współpraca</h2>
+          <p>Prosty i przejrzysty proces od pierwszej rozmowy do gotowej strony online.</p>
+        </div>
+
+        <div class="grid process-grid">
+          <article class="process-card reveal">
+            <span>01</span>
+            <h3>Konsultacja</h3>
+            <p>Omawiamy potrzeby, cele strony, styl marki oraz zakres projektu.</p>
+          </article>
+
+          <article class="process-card reveal">
+            <span>02</span>
+            <h3>Projekt graficzny</h3>
+            <p>Przygotowuję nowoczesny układ strony dopasowany do branży i odbiorców.</p>
+          </article>
+
+          <article class="process-card reveal">
+            <span>03</span>
+            <h3>Realizacja</h3>
+            <p>Koduję stronę, wdrażam sekcje, animacje oraz responsywny wygląd.</p>
+          </article>
+
+          <article class="process-card reveal">
+            <span>04</span>
+            <h3>Publikacja</h3>
+            <p>Pomagam uruchomić stronę na hostingu i przygotować ją do działania online.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WYCENA -->
+    <section id="wycena" class="section pricing">
+      <div class="container">
+        <div class="pricing-box reveal">
+          <div class="pricing-bg-circle circle-one"></div>
+          <div class="pricing-bg-circle circle-two"></div>
+          <div class="pricing-dots"></div>
+
+          <div class="pricing-new-content">
+            <div class="pricing-left">
+              <span class="pricing-badge">Darmowa wycena</span>
+              <h2>Bezpłatna wycena projektu</h2>
+              <p>Odpowiadam na większość zapytań w ciągu 24 godzin. Każdą wycenę przygotowuję indywidualnie, dopasowując zakres projektu do potrzeb Twojej firmy.</p>
+              <a href="#kontakt" class="pricing-main-btn">Otrzymaj darmową wycenę <span>→</span></a>
+            </div>
+
+            <div class="pricing-right">
+              <div class="pricing-time-card">
+                <span class="pricing-time">24h</span>
+                <p>Średni czas przygotowania wyceny</p>
+              </div>
+
+              <div class="pricing-features-new">
+                <div>Analiza potrzeb</div>
+                <div>Transparentna wycena</div>
+                <div>Indywidualne podejście</div>
+                <div>Elastyczny zakres</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAKT -->
+    <section id="kontakt" class="section contact">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2>Porozmawiajmy o Twojej stronie</h2>
+          <p>Opisz krótko swój projekt, a odezwę się z propozycją rozwiązania i darmową wyceną.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-form-box reveal">
+            <h3>Wyślij zapytanie</h3>
+
+           	<form class="contact-form" id="contactForm" action="send-mail.php" method="POST">
+              <label>
+                Imię i nazwisko
+                <input type="text" name="name" placeholder="Jan Kowalski" required />
+              </label>
+
+              <label>
+                Adres e-mail
+                <input type="email" name="email" placeholder="jan@example.com" required />
+              </label>
+
+              <label>
+                Wiadomość
+                <textarea name="message" rows="6" placeholder="Napisz, jakiej strony potrzebujesz..." required></textarea>
+              </label>
+
+              <button type="submit" class="btn btn-primary contact-submit">Wyślij zapytanie <span>→</span></button>
+            </form>
+          </div>
+
+          <div class="contact-card reveal">
+            <div class="contact-card-inner">
+              <h3>Dane kontaktowe</h3>
+              <p class="contact-intro">Skontaktuj się ze mną mailowo albo przez WhatsApp. Odpowiadam możliwie jak najszybciej.</p>
+
+              <div class="contact-actions">
+                <a class="contact-action" href="mailto:kontakt@dapodesign.pl">
+                  <div class="contact-action-icon mail-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M4 6h16v12H4V6z" fill="none" stroke="currentColor" stroke-width="2" />
+                      <path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" />
+                    </svg>
+                  </div>
+                  <div>
+                    <small>E-mail</small>
+                    <strong>kontakt@dapodesign.pl</strong>
+                  </div>
+                </a>
+
+                <a class="contact-action" href="https://wa.me/48574984938" target="_blank" rel="noopener noreferrer">
+                  <div class="contact-action-icon whatsapp-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M12 3a8.6 8.6 0 0 0-7.4 13l-1 4 4.1-1a8.7 8.7 0 1 0 4.3-16z" fill="none" stroke="currentColor" stroke-width="2" />
+                      <path d="M8.8 8.5c.2-.5.4-.5.7-.5h.5c.2 0 .4.1.5.4l.7 1.6c.1.3.1.5-.1.7l-.4.5c.7 1.2 1.7 2.1 3 2.8l.6-.7c.2-.2.4-.3.7-.2l1.6.7c.3.1.4.3.4.6v.5c0 .4-.2.6-.5.8-.7.4-2.3.5-4.5-.8-2.5-1.4-4.2-3.8-4.4-5.2-.1-.6.1-1 .5-1.2z" fill="currentColor" />
+                    </svg>
+                  </div>
+                  <div>
+                    <small>WhatsApp</small>
+                    <strong>+48 574 984 938</strong>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- STOPKA -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo footer-logo">DAPO<span>design</span></a>
+        <p>Projektuję nowoczesne strony internetowe dla firm i marek osobistych.</p>
+      </div>
+
+      <div>
+        <h4>Usługi</h4>
+        <a href="#uslugi">Landing Page / Wizytówka</a>
+        <a href="#uslugi">Strony firmowe</a>
+        <a href="#uslugi">SEO i Google Ads</a>
+        <a href="#uslugi">Wsparcie techniczne</a>
+      </div>
+
+      <div>
+        <h4>Firma</h4>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#proces">Proces</a>
+        <a href="#kontakt">Kontakt</a>
+      </div>
+
+      <div>
+        <h4>Śledź mnie</h4>
+        <div class="social-links">
+            <a href="https://www.instagram.com/potyraladaniel/" target="_blank" class="social-icon" aria-label="Instagram">
+              <img src="assets/instagram.png" alt="Instagram">
+            </a>
+
+            <a href="https://github.com/dapo44" target="_blank" class="social-icon" aria-label="GitHub">
+              <img src="assets/githublogo.png" alt="GitHub">
+            </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 DAPOdesign. Wszelkie prawa zastrzeżone.</p>
+      <div>
+        <a href="polityka-prywatnosci.html">Polityka prywatności</a>
+        <a href="regulamin.html">Regulamin</a>
+      </div>
+    </div>
+  </footer>
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
